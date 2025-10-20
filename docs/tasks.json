@@ -1,0 +1,58 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Set up Development Environment",
+      "description": "Set up the 'uv' virtual environment and install initial dependencies like 'google-api-python-client', 'google-auth-httplib2', 'google-auth-oauthlib', and potentially a CLI framework like 'click' or 'argparse'.",
+      "status": "To Do"
+    },
+    {
+      "id": 2,
+      "title": "Implement MCP Server: Gmail Integration",
+      "description": "Implement the logic to authenticate with the Gmail API using OAuth 2.0. This includes handling credentials and token storage.",
+      "status": "To Do"
+    },
+    {
+      "id": 3,
+      "title": "Implement MCP Server: Email Fetching",
+      "description": "Implement the functionality to search for and fetch emails with the 'MCP_mail' label from the user's Gmail account.",
+      "status": "To Do"
+    },
+    {
+      "id": 4,
+      "title": "Implement MCP Server: Email Saving",
+      "description": "Implement the logic to save the fetched emails to the 'saved_mails' directory. Decide on a format for saving the emails (e.g., .eml, .json, .txt).",
+      "status": "To Do"
+    },
+    {
+      "id": 5,
+      "title": "Define Gemini CLI Command: `gmail_mcp`",
+      "description": "Create the `.gemini/commands/gmail_mcp.toml` file and define the structure and arguments for the `gmail_mcp` command to interact with fetched emails.",
+      "status": "To Do"
+    },
+    {
+      "id": 6,
+      "title": "Implement `gmail_mcp` Command: Email Loading",
+      "description": "Implement the functionality within the `gmail_mcp` command to read and parse the saved emails from the 'saved_mails' directory.",
+      "status": "To Do"
+    },
+    {
+      "id": 7,
+      "title": "Implement `gmail_mcp` Command: Question Answering Logic",
+      "description": "Implement the core logic for the `gmail_mcp` command to understand and answer user questions based on the content of the loaded emails. This might involve simple keyword searching or more advanced NLP techniques.",
+      "status": "To Do"
+    },
+    {
+      "id": 8,
+      "title": "Integration and Testing",
+      "description": "Integrate the MCP Server and the `gmail_mcp` command. Write unit and integration tests for all components to ensure they work correctly together.",
+      "status": "To Do"
+    },
+    {
+      "id": 9,
+      "title": "Documentation",
+      "description": "Write user documentation on how to set up and use the Gemini CLI Agent, including how to configure Gmail API access.",
+      "status": "Done"
+    }
+  ]
+}
